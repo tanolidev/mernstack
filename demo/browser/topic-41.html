@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topic 41</title>
+<style>body{font:1.2rem system-ui;max-width:46rem;margin:3rem auto;padding:1rem;color:#142839} button,input,select{padding:.55rem;font:inherit} button{cursor:pointer}</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Welcome Student</h1>
+  <p class="message">Waiting</p>
+  <ul><li>HTML</li><li>CSS</li></ul>
+</main>
+<script>
+  const title = document.getElementById("title");
+  title.textContent = "DOM is working";
+  document.querySelector(".message").style.color = "teal";
+  console.log(document.querySelectorAll("li").length);
+</script>
+
+</body></html>

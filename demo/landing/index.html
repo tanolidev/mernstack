@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phulra Bazaar | Practice page</title>
+  <link rel="stylesheet" href="output.css">
+</head>
+<body class="bg-stone-50 text-slate-950">
+  <header class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-4 px-5 py-6">
+    <a href="#home" class="font-bold text-xl tracking-tight">Phulra Bazaar</a>
+    <nav aria-label="Main" class="flex gap-6 font-semibold text-teal-800">
+      <a href="#shops" class="hover:underline">Shops</a>
+      <a href="#about" class="hover:underline">About</a>
+    </nav>
+  </header>
+  <main id="home" class="mx-auto max-w-5xl p-5">
+    <section class="grid gap-8 rounded-3xl bg-teal-950 p-7 text-white md:grid-cols-2 md:p-12">
+      <div>
+        <p class="text-sm font-semibold tracking-widest text-teal-200">STUDENT ESSENTIALS</p>
+        <h1 class="mt-4 text-4xl font-bold tracking-tight md:text-5xl">Find your school supplies.</h1>
+        <p class="mt-4 max-w-sm text-teal-100">See sample prices from three local shops, all in one place.</p>
+        <a href="#shops" class="mt-7 inline-block rounded-lg bg-amber-300 px-5 py-3 font-bold text-teal-950 hover:bg-amber-200">Browse shops</a>
+      </div>
+      <aside class="self-center rounded-2xl bg-amber-100 p-6 text-teal-950">
+        <h2 class="text-2xl font-bold">A quick comparison</h2>
+        <p class="my-3">Two notebooks at PKR 120 each and three pens at PKR 30 each.</p>
+        <p class="text-3xl font-bold">PKR 330</p>
+      </aside>
+    </section>
+    <h2 id="shops" class="mt-10 mb-5 text-2xl font-bold">Browse shops</h2>
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <article class="rounded-xl border border-stone-200 bg-white p-5"><h3 class="text-xl font-bold">Hill Books</h3><p class="my-3">A4 notebook</p><p class="font-bold text-teal-800">PKR 120</p></article>
+      <article class="rounded-xl border border-stone-200 bg-white p-5"><h3 class="text-xl font-bold">Valley Pens</h3><p class="my-3">Blue pen</p><p class="font-bold text-teal-800">PKR 30</p></article>
+      <article class="rounded-xl border border-stone-200 bg-white p-5"><h3 class="text-xl font-bold">Town Bags</h3><p class="my-3">Pencil case</p><p class="font-bold text-teal-800">PKR 180</p></article>
+    </div>
+  </main>
+  <footer id="about" class="mt-12 bg-slate-900 p-6 text-center text-sm text-white">MERN practice project. Shop names and prices are fictional.</footer>
+</body>
+</html>

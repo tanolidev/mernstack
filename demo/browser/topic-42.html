@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Topic 42</title>
+<style>body{font:1.2rem system-ui;max-width:46rem;margin:3rem auto;padding:1rem;color:#142839} button,input,select{padding:.55rem;font:inherit} button{cursor:pointer}</style>
+</head>
+<body>
+<h2 id="title">Welcome</h2>
+<button type="button" id="change">Change title</button>
+<script>
+  const button = document.querySelector("#change");
+  button.addEventListener("click", () => {
+    document.querySelector("#title").textContent = "DigiSkills";
+  });
+</script>
+
+</body></html>

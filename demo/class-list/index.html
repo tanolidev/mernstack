@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <title>Class list</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Class list</h1>
+    <form id="entry">
+      <label for="name">Student name</label>
+      <input id="name" required maxlength="60">
+      <button type="submit">Add</button>
+    </form>
+    <p id="count" aria-live="polite">Students: 0</p>
+    <ul id="names"></ul>
+  </main>
+</body>
+</html>
